@@ -63,10 +63,7 @@ Todo el código propio está en `Assets/_Project/Scripts`. Cada componente se cr
 | `HoopScore.cs` | Detecta cuándo la pelota entra por el aro y lo celebra. |
 | `DartBoard.cs` / `DartStick.cs` | Puntos de la diana; vuelo del dardo, clavarse y despegarse al cogerlo. |
 | `OcclusionController.cs` | Oclusión con la malla de la habitación y su activación desde el menú. |
+| `RoomUtils.cs` | Utilidades comunes: textos que miran al usuario, sonidos generados, materiales, piezas sin collider y colocación de cuerpos físicos. |
 | `OVRLogFilter.cs` | Solo en el Editor: evita que los mensajes repetidos del plugin de Meta llenen la consola y bajen los FPS. |
 | `Assets/_Project/Shaders/RoomMeshGrid.shader` | Rejilla con la que se dibuja la malla de la habitación. |
 | `Assets/_Project/Shaders/RoomMeshOccluder.shader` | Malla invisible que tapa los muebles que quedan detrás de objetos reales. |
-
-## Uso de IA
-
-Este proyecto se ha desarrollado con la ayuda de un asistente de IA (Claude, de Anthropic, mediante Claude Code). El asistente propuso y escribió buena parte del código y de la configuración, siguiendo las decisiones de diseño y las pruebas que hicimos en las gafas en cada paso. Todo se ha probado en un Meta Quest 3 real.
